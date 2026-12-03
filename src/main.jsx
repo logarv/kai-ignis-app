@@ -4,7 +4,7 @@ import {
   Activity, Archive, ArrowDownToLine, Bell, BellOff, CalendarDays, Check,
   CheckCircle2, ChevronRight, Clock3, Flame, Flag, Home, Info, Layers3,
   Plus, RefreshCw, Settings, ShieldCheck, Sparkles, Target, Trash2, Trophy,
-  Upload, X, Zap, Map, BookOpen, Dumbbell, Moon, Sunrise, Heart, Briefcase,
+  Upload, X, Zap, Map as MapIcon, BookOpen, Dumbbell, Moon, Sunrise, Heart, Briefcase,
 } from 'lucide-react';
 import './styles.css';
 
@@ -12,7 +12,7 @@ const STORAGE_KEY = 'kai-ignis-discipline-journey-v1';
 const NAV_ITEMS = [
   { id: 'today', label: 'Today', icon: Home },
   { id: 'sessions', label: 'Sessions', icon: Layers3 },
-  { id: 'world', label: 'My World', icon: Map },
+ { id: 'world', label: 'My World', icon: MapIcon },
   { id: 'settings', label: 'Settings', icon: Settings },
 ];
 const CATEGORIES = [
